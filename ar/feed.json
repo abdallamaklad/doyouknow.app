@@ -6,6 +6,16 @@
   "language": "ar",
   "items": [
     {
+      "id": "https://doyouknow.app/ar/article/how-world-test-championship-works.html",
+      "url": "https://doyouknow.app/ar/article/how-world-test-championship-works.html",
+      "title": "كيف تعمل بطولة العالم للكريكيت (التست) فعلياً؟",
+      "content_text": "كيف تعمل بطولة العالم للكريكيت للاختبارات: مرحلة الدوري الممتدة عامين، نظام الاثنتي عشرة نقطة للفوز، الترتيب بالنسبة المئوية، خصومات بطء الأوفرات، والنهائي الوحيد.",
+      "date_published": "2026-12-01",
+      "tags": [
+        "حول العالم"
+      ]
+    },
+    {
       "id": "https://doyouknow.app/ar/article/how-ballon-dor-winner-is-chosen.html",
       "url": "https://doyouknow.app/ar/article/how-ballon-dor-winner-is-chosen.html",
       "title": "كيف يُختار الفائز بجائزة الكرة الذهبية فعلياً؟",
@@ -190,16 +200,6 @@
       "url": "https://doyouknow.app/ar/article/how-saudi-arabias-female-labor-force-participation-target-actually-changed-the-job-market.html",
       "title": "كيف غيّر هدف مشاركة المرأة في العمل سوق الوظائف بالسعودية",
       "content_text": "السعودية حققت هدف 30% لمشاركة المرأة في العمل قبل موعده بتسع سنوات، والهدف الجديد 40%. هذا ما غيّر سوق العمل فعليًا.",
-      "date_published": "2026-09-27",
-      "tags": [
-        "رؤية السعودية 2030 والمشاريع الكبرى"
-      ]
-    },
-    {
-      "id": "https://doyouknow.app/ar/article/how-saudi-arabias-hajj-and-umrah-capacity-expansion-actually-works.html",
-      "url": "https://doyouknow.app/ar/article/how-saudi-arabias-hajj-and-umrah-capacity-expansion-actually-works.html",
-      "title": "كيف يعمل توسيع القدرة الاستيعابية للحج والعمرة في السعودية",
-      "content_text": "السعودية تسعى لاستقبال 30 مليون معتمر وحاج سنويًا بحلول 2030. هذه القطارات والفنادق والتقنيات التي تجعل ذلك ممكنًا.",
       "date_published": "2026-09-27",
       "tags": [
         "رؤية السعودية 2030 والمشاريع الكبرى"

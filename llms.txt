@@ -23,7 +23,7 @@ Articles are written with AI-assisted editorial workflows and checked against th
 - [Saudi Vision 2030 & Megaprojects](https://doyouknow.app/en/category/vision-2030.html): 45 articles. Clear explainers on Saudi Vision 2030, NEOM, and the megaprojects reshaping the Kingdom.
 - [Egypt](https://doyouknow.app/en/category/egypt.html): 49 articles. Discover Egypt's ancient history, pharaohs, monuments, and living culture through clear, reliable guides.
 - [Egypt Practical Guides](https://doyouknow.app/en/category/egypt-guides.html): 35 articles. Clear English guides for travelers to Egypt, covering visas, money, transport, and practical trip planning.
-- [Around the World](https://doyouknow.app/en/category/around-the-world.html): 61 articles. Global stories and cultural explainers from around the world, from everyday traditions to the customs that shape daily life.
+- [Around the World](https://doyouknow.app/en/category/around-the-world.html): 62 articles. Global stories and cultural explainers from around the world, from everyday traditions to the customs that shape daily life.
 - [Self Care](https://doyouknow.app/en/category/self-care.html): 59 articles. Practical self-care guidance for everyday wellbeing, mindfulness, and healthy routines.
 - [Science](https://doyouknow.app/en/category/science.html): 131 articles. Clear explainers on science, discovery, and how the natural world works.
 - [Art](https://doyouknow.app/en/category/art.html): 52 articles. Stories about art, design, and creative culture from the region and beyond.
@@ -48,7 +48,7 @@ Articles are written with AI-assisted editorial workflows and checked against th
 - [الثقافة والمعرفة الإسلامية](https://doyouknow.app/ar/category/islamic.html): 47 مقالاً. شروحات عربية واضحة حول العبادات والتمويل الإسلامي والمواسم الدينية مع احترام السياق والمصادر الموثوقة.
 - [مصر: التاريخ والثقافة](https://doyouknow.app/ar/category/egypt.html): 49 مقالاً. اكتشف تاريخ مصر القديمة وفراعنتها ومعالمها وثقافتها الحية من خلال مقالات عربية واضحة وموثوقة.
 - [أدلة عملية في مصر](https://doyouknow.app/ar/category/egypt-guides.html): 35 مقالاً. أدلة عربية واضحة للمسافرين إلى مصر، تغطي التأشيرات والعملة والتنقل وتخطيط الرحلة.
-- [حول العالم](https://doyouknow.app/ar/category/around-the-world.html): 61 مقالاً. قصص وشروحات ثقافية من حول العالم، من التقاليد اليومية إلى العادات التي تشكل الحياة في مختلف الثقافات.
+- [حول العالم](https://doyouknow.app/ar/category/around-the-world.html): 62 مقالاً. قصص وشروحات ثقافية من حول العالم، من التقاليد اليومية إلى العادات التي تشكل الحياة في مختلف الثقافات.
 - [العناية الذاتية](https://doyouknow.app/ar/category/self-care.html): 59 مقالاً. إرشادات عملية للعناية الذاتية والراحة النفسية والعادات الصحية اليومية.
 - [العلوم](https://doyouknow.app/ar/category/science.html): 131 مقالاً. شروحات واضحة عن العلوم والاكتشافات وكيفية عمل العالم الطبيعي.
 - [الفن](https://doyouknow.app/ar/category/art.html): 52 مقالاً. قصص عن الفن والتصميم والثقافة الإبداعية من المنطقة والعالم.
@@ -62,6 +62,7 @@ Articles are written with AI-assisted editorial workflows and checked against th
 
 ## Latest articles (English)
 
+- [How the World Test Championship Actually Works](https://doyouknow.app/en/article/how-world-test-championship-works.html): How the ICC World Test Championship works: the two-year league stage, the 12-point win system, percentage rankings, over-rate deductions and the one-off final.
 - [How the Ballon d'Or Winner Is Actually Chosen](https://doyouknow.app/en/article/how-ballon-dor-winner-is-chosen.html): Who votes for the Ballon d'Or, how the points system works, the three official judging criteria, and what happens in a tie.
 - [How El Nino Actually Changes Weather Around the World](https://doyouknow.app/en/article/how-el-nino-changes-global-weather.html): What El Nino is, how warmer Pacific water and weaker trade winds shift rain and drought worldwide, and how scientists declare an event.
 - [How Earthquake Magnitude Is Actually Measured](https://doyouknow.app/en/article/how-earthquake-magnitude-is-actually-measured.html): Magnitude is not a damage score but a logarithmic measure of the energy a fault releases, and the scale behind the number has moved from Richter to moment magnitude.
@@ -86,10 +87,10 @@ Articles are written with AI-assisted editorial workflows and checked against th
 - [How Smart Home Hubs Coordinate Different Device Brands](https://doyouknow.app/en/article/how-smart-home-hubs-actually-coordinate-different-brands-of-devices.html): Smart home hubs translate between brands using shared radios and the Matter standard, letting a Google, Apple, and Amazon device share one app.
 - [How the World Happiness Report Actually Ranks Countries](https://doyouknow.app/en/article/how-the-world-happiness-report-actually-ranks-countries.html): The World Happiness Report doesn't add up six factors into a score. Here is what it actually measures and how the ranking really works.
 - [How Trade Shows and Expos Actually Generate Revenue](https://doyouknow.app/en/article/how-trade-shows-and-expos-actually-generate-revenue-for-organizers.html): Trade shows run on booth rentals, sponsorship tiers, and ticket sales. Here is the real revenue model behind expo organizers.
-- [How Trademark Registration Actually Protects a Brand](https://doyouknow.app/en/article/how-trademark-registration-actually-protects-a-brand.html): Trademark registration protects brand names and logos as source identifiers, distinct from copyright and patent law, through use and renewal rules.
 
 ## Latest articles (Arabic / العربية)
 
+- [كيف تعمل بطولة العالم للكريكيت (التست) فعلياً؟](https://doyouknow.app/ar/article/how-world-test-championship-works.html): كيف تعمل بطولة العالم للكريكيت للاختبارات: مرحلة الدوري الممتدة عامين، نظام الاثنتي عشرة نقطة للفوز، الترتيب بالنسبة المئوية، خصومات بطء الأوفرات، والنهائي الوحيد.
 - [كيف يُختار الفائز بجائزة الكرة الذهبية فعلياً؟](https://doyouknow.app/ar/article/how-ballon-dor-winner-is-chosen.html): من يصوّت على الكرة الذهبية، وكيف يعمل نظام النقاط، وما المعايير الثلاثة الرسمية، وماذا يحدث عند تعادل لاعبين.
 - [ما ظاهرة النينيو وكيف تغيّر الطقس حول العالم؟](https://doyouknow.app/ar/article/how-el-nino-changes-global-weather.html): ما هي ظاهرة النينيو، وكيف يؤدي دفء مياه المحيط الهادئ وضعف الرياح التجارية إلى تغيير الأمطار والجفاف عالمياً، وكيف يعلن العلماء حدوثها.
 - [كيف تُقاس قوة الزلزال فعلياً: من ريختر إلى مقياس العزم](https://doyouknow.app/ar/article/how-earthquake-magnitude-is-actually-measured.html): الرقم الذي يتصدر الأخبار بعد كل زلزال ليس درجة للدمار، بل مقياس لوغاريتمي للطاقة التي يطلقها الصدع، وتطورت طريقة حسابه من ريختر إلى مقياس العزم.
@@ -114,11 +115,10 @@ Articles are written with AI-assisted editorial workflows and checked against th
 - [كيف تنسق محاور المنزل الذكي بين أجهزة العلامات المختلفة](https://doyouknow.app/ar/article/how-smart-home-hubs-actually-coordinate-different-brands-of-devices.html): تترجم مراكز المنزل الذكي بين الماركات عبر راديوهات مشتركة ومعيار Matter، فيعمل جهاز جوجل وآبل وأمازون من تطبيق واحد.
 - [كيف يصنف تقرير السعادة العالمي الدول فعلياً](https://doyouknow.app/ar/article/how-the-world-happiness-report-actually-ranks-countries.html): تقرير السعادة العالمي لا يجمع ستة عوامل لينتج الترتيب. إليك ما يقيسه فعليًا وكيف يُحسب الترتيب حقًا.
 - [كيف تحقق المعارض التجارية إيرادات لمنظميها فعلياً](https://doyouknow.app/ar/article/how-trade-shows-and-expos-actually-generate-revenue-for-organizers.html): تعتمد المعارض التجارية على إيجار الأجنحة والرعاية وتذاكر الحضور. إليك نموذج الإيرادات الحقيقي لمنظمي المعارض.
-- [كيف يحمي تسجيل العلامة التجارية العلامة فعلياً](https://doyouknow.app/ar/article/how-trademark-registration-actually-protects-a-brand.html): تسجيل العلامة التجارية يحمي أسماء العلامات وشعاراتها كمحددات مصدر، بخلاف حق النشر وبراءة الاختراع، عبر قواعد الاستخدام والتجديد.
 
 ## Optional
 
-- [Full article index](https://doyouknow.app/llms-full.txt): All 2662 indexable articles with one-line summaries, grouped by language and topic.
+- [Full article index](https://doyouknow.app/llms-full.txt): All 2664 indexable articles with one-line summaries, grouped by language and topic.
 - [Sitemap](https://doyouknow.app/sitemap.xml): Every indexable URL with last-modified dates.
 - [English RSS](https://doyouknow.app/en/rss.xml): Newest English articles.
 - [Arabic RSS](https://doyouknow.app/ar/rss.xml): Newest Arabic articles.
