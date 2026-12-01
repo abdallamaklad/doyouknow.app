@@ -6,6 +6,16 @@
   "language": "en",
   "items": [
     {
+      "id": "https://doyouknow.app/en/article/how-world-test-championship-works.html",
+      "url": "https://doyouknow.app/en/article/how-world-test-championship-works.html",
+      "title": "How the World Test Championship Actually Works",
+      "content_text": "How the ICC World Test Championship works: the two-year league stage, the 12-point win system, percentage rankings, over-rate deductions and the one-off final.",
+      "date_published": "2026-12-01",
+      "tags": [
+        "Around the World"
+      ]
+    },
+    {
       "id": "https://doyouknow.app/en/article/how-ballon-dor-winner-is-chosen.html",
       "url": "https://doyouknow.app/en/article/how-ballon-dor-winner-is-chosen.html",
       "title": "How the Ballon d'Or Winner Is Actually Chosen",
@@ -190,16 +200,6 @@
       "url": "https://doyouknow.app/en/article/how-power-naps-actually-affect-brain-performance.html",
       "title": "How Power Naps Actually Affect Brain Performance",
       "content_text": "Power naps can boost alertness and memory, but nap length matters. Here is what sleep science says about the ideal duration.",
-      "date_published": "2026-09-27",
-      "tags": [
-        "Self Care"
-      ]
-    },
-    {
-      "id": "https://doyouknow.app/en/article/how-progressive-muscle-relaxation-actually-works.html",
-      "url": "https://doyouknow.app/en/article/how-progressive-muscle-relaxation-actually-works.html",
-      "title": "How Progressive Muscle Relaxation Actually Works",
-      "content_text": "Progressive muscle relaxation eases anxiety by deliberately tensing then releasing muscle groups. Here is the science behind why it works.",
       "date_published": "2026-09-27",
       "tags": [
         "Self Care"

@@ -660,6 +660,7 @@ Articles are written with AI-assisted editorial workflows and checked against th
 
 ## Around the World
 
+- [How the World Test Championship Actually Works](https://doyouknow.app/en/article/how-world-test-championship-works.html): How the ICC World Test Championship works: the two-year league stage, the 12-point win system, percentage rankings, over-rate deductions and the one-off final.
 - [How the Ballon d'Or Winner Is Actually Chosen](https://doyouknow.app/en/article/how-ballon-dor-winner-is-chosen.html): Who votes for the Ballon d'Or, how the points system works, the three official judging criteria, and what happens in a tie.
 - [How the World Happiness Report Actually Ranks Countries](https://doyouknow.app/en/article/how-the-world-happiness-report-actually-ranks-countries.html): The World Happiness Report doesn't add up six factors into a score. Here is what it actually measures and how the ranking really works.
 - [How Undersea Internet Cables Actually Connect the World](https://doyouknow.app/en/article/how-undersea-internet-cables-actually-connect-the-world.html): Satellites barely register. Roughly 99% of intercontinental internet traffic runs through cables lying on the ocean floor. Here's how.
@@ -2059,6 +2060,7 @@ Articles are written with AI-assisted editorial workflows and checked against th
 
 ## حول العالم
 
+- [كيف تعمل بطولة العالم للكريكيت (التست) فعلياً؟](https://doyouknow.app/ar/article/how-world-test-championship-works.html): كيف تعمل بطولة العالم للكريكيت للاختبارات: مرحلة الدوري الممتدة عامين، نظام الاثنتي عشرة نقطة للفوز، الترتيب بالنسبة المئوية، خصومات بطء الأوفرات، والنهائي الوحيد.
 - [كيف يُختار الفائز بجائزة الكرة الذهبية فعلياً؟](https://doyouknow.app/ar/article/how-ballon-dor-winner-is-chosen.html): من يصوّت على الكرة الذهبية، وكيف يعمل نظام النقاط، وما المعايير الثلاثة الرسمية، وماذا يحدث عند تعادل لاعبين.
 - [كيف يصنف تقرير السعادة العالمي الدول فعلياً](https://doyouknow.app/ar/article/how-the-world-happiness-report-actually-ranks-countries.html): تقرير السعادة العالمي لا يجمع ستة عوامل لينتج الترتيب. إليك ما يقيسه فعليًا وكيف يُحسب الترتيب حقًا.
 - [كيف تربط الكابلات البحرية العالم بالإنترنت فعلياً](https://doyouknow.app/ar/article/how-undersea-internet-cables-actually-connect-the-world.html): الأقمار الصناعية دورها ضئيل جدًا. نحو 99% من حركة الإنترنت بين القارات تمر عبر كابلات على قاع المحيط. إليك كيف.
