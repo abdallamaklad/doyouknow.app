@@ -6,6 +6,16 @@
   "language": "ar",
   "items": [
     {
+      "id": "https://doyouknow.app/ar/article/how-museums-build-their-collections.html",
+      "url": "https://doyouknow.app/ar/article/how-museums-build-their-collections.html",
+      "title": "كيف تبني المتاحف مجموعاتها الفنية فعلًا",
+      "content_text": "من الشراء والهدايا والوصايا إلى الأعمال المُكلَّفة والإعارات: كيف تقرر المتاحف ما يدخل مجموعاتها، وكيف تتحقق من مصدر كل قطعة، وتُخرج الأعمال بمسؤولية.",
+      "date_published": "2026-12-15",
+      "tags": [
+        "الفن"
+      ]
+    },
+    {
       "id": "https://doyouknow.app/ar/article/how-world-test-championship-works.html",
       "url": "https://doyouknow.app/ar/article/how-world-test-championship-works.html",
       "title": "كيف تعمل بطولة العالم للكريكيت (التست) فعلياً؟",
@@ -193,16 +203,6 @@
       "date_published": "2026-09-27",
       "tags": [
         "التقنية"
-      ]
-    },
-    {
-      "id": "https://doyouknow.app/ar/article/how-saudi-arabias-female-labor-force-participation-target-actually-changed-the-job-market.html",
-      "url": "https://doyouknow.app/ar/article/how-saudi-arabias-female-labor-force-participation-target-actually-changed-the-job-market.html",
-      "title": "كيف غيّر هدف مشاركة المرأة في العمل سوق الوظائف بالسعودية",
-      "content_text": "السعودية حققت هدف 30% لمشاركة المرأة في العمل قبل موعده بتسع سنوات، والهدف الجديد 40%. هذا ما غيّر سوق العمل فعليًا.",
-      "date_published": "2026-09-27",
-      "tags": [
-        "رؤية السعودية 2030 والمشاريع الكبرى"
       ]
     }
   ]

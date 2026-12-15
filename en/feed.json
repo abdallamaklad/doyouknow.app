@@ -6,6 +6,16 @@
   "language": "en",
   "items": [
     {
+      "id": "https://doyouknow.app/en/article/how-museums-build-their-collections.html",
+      "url": "https://doyouknow.app/en/article/how-museums-build-their-collections.html",
+      "title": "How Museums Actually Build Their Collections",
+      "content_text": "From purchases, gifts and bequests to commissions and loans, here is how museums decide what enters their collections, verify provenance, and deaccession responsibly.",
+      "date_published": "2026-12-15",
+      "tags": [
+        "Art"
+      ]
+    },
+    {
       "id": "https://doyouknow.app/en/article/how-world-test-championship-works.html",
       "url": "https://doyouknow.app/en/article/how-world-test-championship-works.html",
       "title": "How the World Test Championship Actually Works",
@@ -193,16 +203,6 @@
       "date_published": "2026-09-27",
       "tags": [
         "People and Society"
-      ]
-    },
-    {
-      "id": "https://doyouknow.app/en/article/how-power-naps-actually-affect-brain-performance.html",
-      "url": "https://doyouknow.app/en/article/how-power-naps-actually-affect-brain-performance.html",
-      "title": "How Power Naps Actually Affect Brain Performance",
-      "content_text": "Power naps can boost alertness and memory, but nap length matters. Here is what sleep science says about the ideal duration.",
-      "date_published": "2026-09-27",
-      "tags": [
-        "Self Care"
       ]
     }
   ]
