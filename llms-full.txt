@@ -921,6 +921,7 @@ Articles are written with AI-assisted editorial workflows and checked against th
 
 ## Art
 
+- [How Museums Actually Build Their Collections](https://doyouknow.app/en/article/how-museums-build-their-collections.html): From purchases, gifts and bequests to commissions and loans, here is how museums decide what enters their collections, verify provenance, and deaccession responsibly.
 - [How Pigments Were Actually Sourced Before Synthetic Dyes](https://doyouknow.app/en/article/how-pigments-were-actually-sourced-before-synthetic-dyes.html): Ultramarine cost more than gold and Tyrian purple took thousands of crushed snails per gram, so pigment cost directly decided which colors artists could use.
 - [Why Egg Tempera Was Used Before Oil Paint](https://doyouknow.app/en/article/why-egg-tempera-was-used-before-oil-paint.html): Egg tempera dried in minutes and forced thin hatched brushwork; oil paint's slow drying let painters blend, which is why it displaced tempera.
 - [Why Self-Portraits Became a Distinct Genre](https://doyouknow.app/en/article/why-self-portraits-became-a-distinct-genre.html): Better mirrors and a free, always-available model turned rare self-portrait cameos into a full Renaissance genre used for skill display and self-promotion.
@@ -2321,6 +2322,7 @@ Articles are written with AI-assisted editorial workflows and checked against th
 
 ## الفن
 
+- [كيف تبني المتاحف مجموعاتها الفنية فعلًا](https://doyouknow.app/ar/article/how-museums-build-their-collections.html): من الشراء والهدايا والوصايا إلى الأعمال المُكلَّفة والإعارات: كيف تقرر المتاحف ما يدخل مجموعاتها، وكيف تتحقق من مصدر كل قطعة، وتُخرج الأعمال بمسؤولية.
 - [كيف كانت تُستخرج الأصباغ فعلياً قبل الأصباغ الصناعية](https://doyouknow.app/ar/article/how-pigments-were-actually-sourced-before-synthetic-dyes.html): كلّف اللازورد أكثر من الذهب، واحتاج الأرجواني الصوري آلاف الحلزونات المسحوقة لكل غرام، فحددت تكلفة الصبغة مباشرة الألوان التي استطاع الفنانون استخدامها.
 - [لماذا استُخدمت تمبرا البيض قبل الطلاء الزيتي](https://doyouknow.app/ar/article/why-egg-tempera-was-used-before-oil-paint.html): تمبرا البيض كانت تجف خلال دقائق فرضت ضربات فرشاة رفيعة متشابكة، بينما جفاف الزيت البطيء سمح بالمزج فحل محلها.
 - [لماذا أصبحت اللوحات الذاتية نوعاً فنياً مستقلاً](https://doyouknow.app/ar/article/why-self-portraits-became-a-distinct-genre.html): المرايا الأفضل ونموذج مجاني متاح دومًا حوّلا الظهور النادر للفنان في لوحاته إلى نوع فني كامل في عصر النهضة استُخدم لعرض المهارة والترويج الذاتي.

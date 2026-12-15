@@ -5,7 +5,23 @@
   <link>https://doyouknow.app/</link>
   <description>Facts and practical guides from doyouknow.app</description>
   <language>en-ar</language>
-  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <item>
+    <title>How Museums Actually Build Their Collections</title>
+    <link>https://doyouknow.app/en/article/how-museums-build-their-collections.html</link>
+    <guid isPermaLink="true">https://doyouknow.app/en/article/how-museums-build-their-collections.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>From purchases, gifts and bequests to commissions and loans, here is how museums decide what enters their collections, verify provenance, and deaccession responsibly.</description>
+    <category>Art</category>
+  </item>
+  <item>
+    <title>كيف تبني المتاحف مجموعاتها الفنية فعلًا</title>
+    <link>https://doyouknow.app/ar/article/how-museums-build-their-collections.html</link>
+    <guid isPermaLink="true">https://doyouknow.app/ar/article/how-museums-build-their-collections.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>من الشراء والهدايا والوصايا إلى الأعمال المُكلَّفة والإعارات: كيف تقرر المتاحف ما يدخل مجموعاتها، وكيف تتحقق من مصدر كل قطعة، وتُخرج الأعمال بمسؤولية.</description>
+    <category>الفن</category>
+  </item>
   <item>
     <title>How the World Test Championship Actually Works</title>
     <link>https://doyouknow.app/en/article/how-world-test-championship-works.html</link>
@@ -287,14 +303,6 @@
     <category>الناس والمجتمع</category>
   </item>
   <item>
-    <title>How Power Naps Actually Affect Brain Performance</title>
-    <link>https://doyouknow.app/en/article/how-power-naps-actually-affect-brain-performance.html</link>
-    <guid isPermaLink="true">https://doyouknow.app/en/article/how-power-naps-actually-affect-brain-performance.html</guid>
-    <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-    <description>Power naps can boost alertness and memory, but nap length matters. Here is what sleep science says about the ideal duration.</description>
-    <category>Self Care</category>
-  </item>
-  <item>
     <title>كيف تؤثر قيلولة الطاقة على أداء الدماغ فعلياً</title>
     <link>https://doyouknow.app/ar/article/how-power-naps-actually-affect-brain-performance.html</link>
     <guid isPermaLink="true">https://doyouknow.app/ar/article/how-power-naps-actually-affect-brain-performance.html</guid>
@@ -317,14 +325,6 @@
     <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
     <description>كيف تتجنب الأقمار الصناعية مثل ستارلينك الاصطدام في الفضاء: بيانات التقارب وحدود الخطر ومناورات التجنب الذاتية.</description>
     <category>التقنية</category>
-  </item>
-  <item>
-    <title>كيف غيّر هدف مشاركة المرأة في العمل سوق الوظائف بالسعودية</title>
-    <link>https://doyouknow.app/ar/article/how-saudi-arabias-female-labor-force-participation-target-actually-changed-the-job-market.html</link>
-    <guid isPermaLink="true">https://doyouknow.app/ar/article/how-saudi-arabias-female-labor-force-participation-target-actually-changed-the-job-market.html</guid>
-    <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-    <description>السعودية حققت هدف 30% لمشاركة المرأة في العمل قبل موعده بتسع سنوات، والهدف الجديد 40%. هذا ما غيّر سوق العمل فعليًا.</description>
-    <category>رؤية السعودية 2030 والمشاريع الكبرى</category>
   </item>
 </channel>
 </rss>
