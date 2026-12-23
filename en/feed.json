@@ -66,36 +66,6 @@
       ]
     },
     {
-      "id": "https://doyouknow.app/en/article/saudi-consumer-protection-guide.html",
-      "url": "https://doyouknow.app/en/article/saudi-consumer-protection-guide.html",
-      "title": "Saudi Consumer Protection Guide",
-      "content_text": "Saudi consumer rights explained: the 7-day return rule, refund rights, the 1900 hotline, and how the NCPA and Ministry of Commerce help.",
-      "date_published": "2026-09-27",
-      "tags": [
-        "Saudi Practical Guides"
-      ]
-    },
-    {
-      "id": "https://doyouknow.app/en/article/saudi-emergency-services-guide.html",
-      "url": "https://doyouknow.app/en/article/saudi-emergency-services-guide.html",
-      "title": "Saudi Emergency Services Guide",
-      "content_text": "Saudi Arabia's real emergency numbers explained: 997, 998, 999, 911 and when each one applies, plus what to say when you call.",
-      "date_published": "2026-09-27",
-      "tags": [
-        "Saudi Practical Guides"
-      ]
-    },
-    {
-      "id": "https://doyouknow.app/en/article/saudi-social-media-and-internet-rules-guide.html",
-      "url": "https://doyouknow.app/en/article/saudi-social-media-and-internet-rules-guide.html",
-      "title": "Saudi Social Media and Internet Rules Guide",
-      "content_text": "Saudi Arabia's real internet and social media rules: CST oversight, the Anti-Cyber Crime Law, and the honest VPN situation.",
-      "date_published": "2026-09-27",
-      "tags": [
-        "Saudi Practical Guides"
-      ]
-    },
-    {
       "id": "https://doyouknow.app/en/article/cairo-uber-careem-taxi-guide.html",
       "url": "https://doyouknow.app/en/article/cairo-uber-careem-taxi-guide.html",
       "title": "Cairo Uber and Careem Taxi Guide",
@@ -203,6 +173,36 @@
       "date_published": "2026-09-27",
       "tags": [
         "People and Society"
+      ]
+    },
+    {
+      "id": "https://doyouknow.app/en/article/how-power-naps-actually-affect-brain-performance.html",
+      "url": "https://doyouknow.app/en/article/how-power-naps-actually-affect-brain-performance.html",
+      "title": "How Power Naps Actually Affect Brain Performance",
+      "content_text": "Power naps can boost alertness and memory, but nap length matters. Here is what sleep science says about the ideal duration.",
+      "date_published": "2026-09-27",
+      "tags": [
+        "Self Care"
+      ]
+    },
+    {
+      "id": "https://doyouknow.app/en/article/how-progressive-muscle-relaxation-actually-works.html",
+      "url": "https://doyouknow.app/en/article/how-progressive-muscle-relaxation-actually-works.html",
+      "title": "How Progressive Muscle Relaxation Actually Works",
+      "content_text": "Progressive muscle relaxation eases anxiety by deliberately tensing then releasing muscle groups. Here is the science behind why it works.",
+      "date_published": "2026-09-27",
+      "tags": [
+        "Self Care"
+      ]
+    },
+    {
+      "id": "https://doyouknow.app/en/article/how-satellite-constellations-avoid-colliding-with-each-other.html",
+      "url": "https://doyouknow.app/en/article/how-satellite-constellations-avoid-colliding-with-each-other.html",
+      "title": "How Satellite Constellations Avoid Colliding With Each Other",
+      "content_text": "How satellites like Starlink dodge each other in orbit: conjunction data, risk thresholds, and autonomous avoidance burns.",
+      "date_published": "2026-09-27",
+      "tags": [
+        "Technology Explained"
       ]
     }
   ]

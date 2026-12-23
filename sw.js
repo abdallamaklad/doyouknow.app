@@ -3,7 +3,7 @@
    Cache-first strategy with stale-while-revalidate for HTML
    ============================================ */
 
-const CACHE_NAME = 'dyk-5f9e795f699d';
+const CACHE_NAME = 'dyk-4e6551cdab04';
 
 // Core shell pages and assets
 const CORE_URLS = [
