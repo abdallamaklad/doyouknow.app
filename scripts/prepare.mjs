@@ -642,9 +642,8 @@ function injectCriticalCSS(html, criticalCSS) {
     return stylesheetLink;
   });
   const inlineStyle = `<style data-critical="true">${criticalCSS}</style>`;
-  const preloadLink = `<link rel="preload" href="/assets/css/style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">`;
-  const noscriptFallback = `<noscript><link rel="stylesheet" href="/assets/css/style.css"></noscript>`;
-  const replacement = `${inlineStyle}\n${preloadLink}\n${noscriptFallback}`;
+  // Blocking on purpose: loading this async painted the page half-styled and then shifted it (CLS 0.4-1.0).
+  const replacement = `${inlineStyle}\n${stylesheetLink}`;
   if (!hasStylesheet) return html.replace('</head>', `${replacement}</head>`);
   html = html.replace(stylesheetLink, replacement);
   return html;
